@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.PlayRent" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_purple</item>
+        <item name="colorPrimaryVariant">@color/accent_purple_dark</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        <item name="colorSecondary">@color/accent_purple_light</item>
+        <item name="colorOnSecondary">@color/text_white</item>
+        <item name="android:statusBarColor">@color/bg_navy_dark</item>
+        <item name="android:navigationBarColor">@color/surface_navy</item>
+        <item name="android:windowBackground">@color/bg_navy_dark</item>
+        <item name="android:textColor">@color/text_white</item>
+    </style>
+</resources>

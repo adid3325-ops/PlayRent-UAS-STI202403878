@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:background="@drawable/bg_card_navy"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_unit_type_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PlayStation 5"
+        android:textColor="@color/text_gray_muted"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tv_unit_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="PS5-01"
+        android:textColor="@color/text_white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_unit_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_badge_available"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:text="Tersedia"
+        android:textColor="@color/status_available"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
